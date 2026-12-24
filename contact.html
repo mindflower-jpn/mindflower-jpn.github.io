@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mindflower — contact</title>
+<meta name="description" content="mindflower is the solo audio-visual project of Gen Yamada, based in Tokyo.">
+<style>
+body{font-family:Helvetica,Arial,sans-serif;color:#111;background:#fff;margin:0;padding:48px 20px 80px;line-height:1.6}
+main{max-width:720px;margin:0 auto}
+h1{font-size:28px;font-weight:400;letter-spacing:.04em;margin:0}
+h1 a{color:#111;text-decoration:none}
+.sub{color:#666;margin:4px 0 24px}
+nav{margin-bottom:40px}
+nav a{margin-right:18px;color:#111;text-decoration:none}
+nav a.on{text-decoration:underline}
+h2{font-size:13px;font-weight:400;letter-spacing:.18em;text-transform:uppercase;color:#888;margin:56px 0 16px}
+p{margin:0 0 16px}
+a{color:#111}
+.works{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
+.work{text-decoration:none}
+.work img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#eee}
+.work span{display:block;margin-top:6px;font-size:14px}
+.work small{color:#888}
+ul.live{list-style:none;padding:0;margin:0}
+ul.live li{display:flex;gap:16px;padding:7px 0;border-bottom:1px solid #eee;font-size:14px;align-items:baseline}
+.d{color:#888;font-variant-numeric:tabular-nums;white-space:nowrap}
+.t{flex:1}
+.place{display:block;color:#888;font-size:12px;margin-top:1px}
+.typ{color:#888;font-size:12px;border:1px solid #ddd;padding:0 5px;border-radius:3px;margin-left:6px}
+.fly{background:none;border:none;color:#888;font-size:12px;cursor:pointer;text-decoration:underline;padding:0}
+.links a{margin-right:18px}
+#lb{display:none;position:fixed;inset:0;background:rgba(0,0,0,.85);align-items:center;justify-content:center;cursor:pointer;z-index:9}
+#lb img{max-width:92vw;max-height:92vh}
+footer{margin-top:72px;color:#888;font-size:13px}
+@media (max-width:600px){
+ body{padding:28px 16px 56px}
+ h1{font-size:24px}
+ ul.live li{gap:10px;font-size:13px;padding:8px 0}
+ .d{font-size:12px;padding-top:1px}
+ .works{grid-template-columns:1fr 1fr;gap:12px}
+}
+</style></head><body><main>
+<h1><a href="index.html">mindflower</a></h1>
+<p class="sub">Gen Yamada — Tokyo, Japan</p>
+<nav><a href='index.html'>Top</a><a href='works.html'>Works</a><a href='live.html'>Live</a><a href='contact.html' class=on>Contact</a></nav>
+
+<h2>Contact</h2>
+<p><a href="mailto:mindflower.info@gmail.com">mindflower.info@gmail.com</a></p>
+<p class="links">
+<a href="https://www.instagram.com/mindflovver/" target="_blank" rel="noopener">Instagram</a>
+<a href="https://mindflower.bandcamp.com/" target="_blank" rel="noopener">Bandcamp</a>
+<a href="https://www.youtube.com/@mindflovver" target="_blank" rel="noopener">YouTube</a>
+</p>
+
+<footer>mindflower — Tokyo</footer>
+</main>
+<div id="lb"><img alt="flyer"></div>
+<script>
+const lb=document.getElementById('lb'),im=lb.querySelector('img');
+document.querySelectorAll('.fly').forEach(b=>b.onclick=()=>{im.src=b.dataset.img;lb.style.display='flex'});
+lb.onclick=()=>{lb.style.display='none';im.src=''};
+</script>
+</body></html>
